@@ -5,5 +5,5 @@ Welcome to the vamojunto wiki!
 * José Lucas Silva Freitas  
 Email: jose.freitas@ccc.ufcg.edu.br
 
-* Fabiana Alves Gomes
+* Fabiana Alves Gomes  
 Email: fabiana.gomes@ccc.ufcg.edu.br
