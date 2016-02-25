@@ -10,3 +10,4 @@ Email: fabiana.gomes@ccc.ufcg.edu.br
 
 * Gabriel Joseph Ramos Rafael
 Email: gabriel.rafael@ccc.ufcg.edu.br
+
