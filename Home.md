@@ -10,3 +10,6 @@ Email: fabiana.gomes@ccc.ufcg.edu.br
 
 * José Lucas Silva Freitas  
 Email: jose.freitas@ccc.ufcg.edu.br
+
+* Waléria Pereira Camilo
+Email: waleria.camilo@ccc.ufcg.edu.br
