@@ -1,2 +1,2 @@
 Proposta inicial das telas
-![Telas](http://postimg.org/image/y7iqu3sl9)
+![Telas](http://s30.postimg.org/n7xjii269/9a8e9296_a62f_49ac_9984_ea3b9a93e54b.jpg)
