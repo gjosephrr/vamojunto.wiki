@@ -11,7 +11,8 @@ Welcome to the vamojunto wiki!
 * José Lucas Silva Freitas  
   Email: jose.freitas@ccc.ufcg.edu.br
 
-* Ricardo Magno do N. Ferreira
+* Ricardo Magno do Nascimento Ferreira
+
 Email: ricardo.ferreira@ccc.ufcg.edu.br
 
 * Waléria Pereira Camilo   
