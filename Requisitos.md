@@ -1,4 +1,74 @@
-### [User Stories](https://docs.google.com/document/u/1/d/18vhtHn0gUpMXOcyNIEWupj-4tJFZTLaGF4nytXaaHXI/pub)
+### User Stories
+
+US 01 - Como um possível usuário do sistema, gostaria de efetuar o cadastro como motorista e/ou passageiro.
+
+Critérios de aceitação:
+O sistema deve oferecer as opções de cadastro:
+Para motorista:
+o cadastro deve solicitar o nome, número de matrícula, número de telefone, e-mail, o número de vagas disponíveis no seu veículo e endereço (bairro e rua).
+Para passageiro:
+o cadastro deve solicitar o nome, número de matrícula, número de telefone, e-mail e endereço (bairro e rua).
+
+------------------------------------------------------------------------------------------------------------------------
+
+US 02 - Como um motorista devo cadastrar o meu horário de partida, bem como o horário e o endereço de retorno - caso este endereço seja diferente do cadastrado - para que potenciais passageiros possam visualizar a disponibilidade de vaga.
+
+Critérios de aceitação:
+Ao efetuar a autenticação no sistema, deve ser possível:
+cadastrar os meus horários de partida e de retorno para o destino.
+
+------------------------------------------------------------------------------------------------------------------------
+
+US 03 - Como um motorista gostaria de visualizar as informações do bairro e do horário do passageiro para então poder aceitar ou não a solicitação.
+
+Critérios de aceitação:
+Encontrando pedidos, o sistema deve listar as informações do destino (bairro), horário, nome e foto, para que então seja possível ou não aceitá-los.
+
+-----------------------------------------------------------------------------------------------------------------------
+
+US 04 - Como um motorista quero aceitar ou recusar um pedido de carona.
+
+Critérios de aceitação:
+Ao ser notificado da solicitação de carona, o motorista deve ter a opção de aceitá-la ou recusá-la.
+Ao clicar em “aceitar”, é possível visualizar o telefone do passageiro. O passageiro deve ser notificado. No carro do motorista deve ser subtraído uma vaga do total de vagas disponíveis.
+Ao clicar em “recusar” o passageiro deve ser notificado da decisão do motorista.
+
+------------------------------------------------------------------------------------------------------------------------
+
+US 05 - Como um passageiro devo cadastrar o meu horário de partida, bem como o horário e o endereço de retorno, caso este endereço seja diferente do cadastrado.
+
+Critérios de aceitação:
+Ao efetuar a autenticação no sistema, deve ser possível:
+cadastrar os meus horários de partida e de retorno para o destino.
+
+------------------------------------------------------------------------------------------------------------------------
+
+US 06 - Como um passageiro gostaria de ver quais os motoristas com o mesmo endereço(bairro) e horário de partida que eu.
+
+Critérios de aceitação:
+O sistema deve listar o nome e o número de telefone dos motoristas com as mesmas características informadas pelo passageiro.
+O sistema deve listar também aqueles motoristas cuja rota compreendam o meu endereço.
+O sistema só deve listar motoristas com pelo menos uma vaga disponível.
+
+------------------------------------------------------------------------------------------------------------------------
+
+US 07 - Como um passageiro gostaria de ver quais os motoristas com o mesmo endereço(bairro) de destino e horário de retorno que eu.
+
+Critérios de aceitação:
+O sistema deve listar o nome e o número de telefone dos motoristas com as mesmas características informadas pelo passageiro.
+O sistema deve listar também aqueles motoristas cuja rota compreendam o meu endereço.
+O sistema só deve listar motoristas com pelo menos uma vaga disponível.
+
+------------------------------------------------------------------------------------------------------------------------
+
+US 08 - Como um passageiro gostaria de agendar uma carona.
+
+Critérios de aceitação:
+O passageiro só pode solicitar carona a um motorista cuja rota compreenda o seu endereço de destino e/ou partida e horários.
+O passageiro clica em um dos motoristas listados pelas US 07 e US 08 e tem a opção de solicitar a carona.
+O motorista será notificado de que há uma solicitação de carona, com os detalhes de dia e hora.
+
+------------------------------------------------------------------------------------------------------------------------
 
 Novas User Stories (Adicionais)
 
