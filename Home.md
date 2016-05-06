@@ -17,4 +17,6 @@ Welcome to the vamojunto wiki!
 * Waléria Pereira Camilo   
   Email: waleria.camilo@ccc.ufcg.edu.br
 
-Google Doc :https://docs.google.com/document/d/1Qh1tkuF33GQ1EwRWLX-3tyMdj6ww3vAJEpEnysub7ZE
+  Google Doc :https://docs.google.com/document/d/1Qh1tkuF33GQ1EwRWLX-3tyMdj6ww3vAJEpEnysub7ZE
+
+  Doc Fase 3 :https://docs.google.com/document/d/1uUtBLIKxaMoYS_NltDR6Ycua-qE73Zz3Wt7Ak4qIlFg/edit
